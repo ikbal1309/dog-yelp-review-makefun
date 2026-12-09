@@ -5,8 +5,8 @@ from pathlib import Path
 
 OUTPUT_PATH = Path("/output/entry.txt")
 ENTRY = (
-    "★★★★☆ The Vet: Smelled like thirty scared dogs, paws slid on the metal table, "
-    "stranger stuck a cold beeper up my butt. Docked one star because the wall peanut butter ran out."
+    "★★★☆☆ The Vet: Floor smells like forty dogs, free liver treats, great belly rubs. "
+    "Lost two stars because he checked my butt and wouldn't let me sniff his."
 )
 
 
